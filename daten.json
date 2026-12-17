@@ -1,0 +1,157 @@
+{
+ "firma": "Henning Pein Baumschulen",
+ "firma_genitiv": "von Henning Pein Baumschulen",
+ "stelle": "Kaufmännischer Mitarbeiter (m/w/d)",
+ "ort": "Appen",
+ "plz": "25482",
+ "branche": "gartencenter",
+ "stelle_id": 1552,
+ "farbe_primary": "#267A38",
+ "farbe_secondary": "#339F4A",
+ "region_badge": "Appen & Umgebung",
+ "benefit_top": "Jahresprämie, Urlaubs- & Weihnachtsgeld",
+ "benefits": [
+  "Unbefristeter Arbeitsvertrag in Vollzeit",
+  "Jahresprämie, Urlaubsgeld und Weihnachtsgeld",
+  "Betriebliche Altersvorsorge",
+  "Flexible Arbeitszeiten",
+  "Jobrad-Leasing und Kita-Zuschuss",
+  "Hilfe bei der Wohnungssuche",
+  "Moderner Arbeitsplatz und persönliche Einarbeitung",
+  "Flache Hierarchien, kurze Entscheidungswege und Freiraum für eigene Ideen",
+  "Freundliches Arbeitsklima und Betriebsausflüge",
+  "Langfristige Entwicklungsperspektiven"
+ ],
+ "aufgaben": [
+  "Du übernimmst einen bestehenden Kundenstamm und betreust ihn eigenverantwortlich: Beratung, Angebote, Auftragsabwicklung vor Ort bis zur Rechnung",
+  "Du bist die Schnittstelle zwischen Büro und Produktion und wirkst an der Produktionsplanung mit",
+  "Du pflegst den persönlichen Kontakt zu unseren Lieferanten und organisierst selbstständig den Einkauf",
+  "Du bringst eigene Ideen ein und entwickelst betriebliche Abläufe gemeinsam mit uns weiter"
+ ],
+ "anforderung": "Du hast kaufmännisches Verständnis, Freude am Verkaufen und Lust auf Menschen, und du baust gerne langfristige, vertrauensvolle Kundenbeziehungen auf. Du begeisterst dich für Pflanzen, Natur und die grüne Branche. Idealerweise bringst du einen gärtnerischen oder landwirtschaftlichen Hintergrund mit, interessierte Quereinsteiger sind aber herzlich willkommen. Du gehst sicher mit MS Office um, bist offen für digitale Lösungen und denkst flexibel. Führerschein Klasse B.",
+ "fachrichtungen_frage": "Was ist dein beruflicher Hintergrund?",
+ "fachrichtungen": [
+  {
+   "label": "Gärtnerei / Baumschule",
+   "icon": "🌳",
+   "qualifikationen": [
+    {
+     "label": "Ausbildung abgeschlossen",
+     "icon": "🎓"
+    },
+    {
+     "label": "Erfahren ohne Ausbildung",
+     "icon": "💪"
+    },
+    {
+     "label": "Noch keine Berufserfahrung",
+     "icon": "🌱"
+    }
+   ]
+  },
+  {
+   "label": "Landwirtschaft",
+   "icon": "🌾",
+   "qualifikationen": [
+    {
+     "label": "Ausbildung abgeschlossen",
+     "icon": "🎓"
+    },
+    {
+     "label": "Erfahren ohne Ausbildung",
+     "icon": "💪"
+    },
+    {
+     "label": "Noch keine Berufserfahrung",
+     "icon": "🌱"
+    }
+   ]
+  },
+  {
+   "label": "Kaufmännisch / Verkauf",
+   "icon": "💼",
+   "qualifikationen": [
+    {
+     "label": "Kaufmännische Ausbildung",
+     "icon": "🎓"
+    },
+    {
+     "label": "Erfahrung im Verkauf / Büro",
+     "icon": "💪"
+    },
+    {
+     "label": "Noch keine Berufserfahrung",
+     "icon": "🌱"
+    }
+   ]
+  },
+  {
+   "label": "Quereinstieg / anderer Bereich",
+   "icon": "🔄",
+   "qualifikationen": [
+    {
+     "label": "Ausbildung in anderem Beruf",
+     "icon": "📘"
+    },
+    {
+     "label": "Erfahren ohne Ausbildung",
+     "icon": "💪"
+    },
+    {
+     "label": "Noch keine Berufserfahrung",
+     "icon": "🎒"
+    }
+   ]
+  }
+ ],
+ "fuehrerschein_optionen": [
+  {
+   "label": "Ja, Klasse B",
+   "icon": "🚗"
+  },
+  {
+   "label": "Ja, B und BE",
+   "icon": "🚚"
+  },
+  {
+   "label": "Nein",
+   "icon": "❌"
+  }
+ ],
+ "ueber": {
+  "fakten": [
+   {
+    "zahl": "1979",
+    "label": "gegründet"
+   },
+   {
+    "zahl": "25",
+    "label": "Mitarbeiter"
+   },
+   {
+    "zahl": "Appen",
+    "label": "Forstbaumschule"
+   }
+  ],
+  "text": "Henning Pein Baumschulen ist eine Forstbaumschule in Appen, gegründet 1979, mit 25 Mitarbeitern. Hier treffen Natur und Technik, Tradition und Innovation aufeinander. Qualität, Zuverlässigkeit, Vertrauen und ein persönliches Miteinander zählen im Team genauso viel wie gute Pflanzen."
+ },
+ "kunde_tab": "151 Henning Pein Baumschulen",
+ "quelle": "https://henning-pein-baumschulen.green-careers.de",
+ "logo": "logo.png",
+ "hero_bild": "img/portal/lp-hero-team.jpg",
+ "bilder": [
+  "img/portal/lp-01-hof.jpg",
+  "img/portal/lp-03-pein-hecke.jpg",
+  "img/portal/lp-02-hecke-fahrzeuge.jpg",
+  "img/portal/lp-04-ortsschild.jpg",
+  "img/portal/lp-05-hausschuhe.jpg",
+  "img/portal/lp-06-stoerche.jpg"
+ ],
+ "karte": {
+  "bild": "img/karte.jpg",
+  "label": "Appen (25482)"
+ },
+ "meta_geo": [
+  "Almtweg 50, 25482 Appen"
+ ]
+}
